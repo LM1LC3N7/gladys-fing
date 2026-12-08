@@ -21,7 +21,7 @@ bloqué, rien de renommé).
 > Fing qu'utilise Home Assistant, et testée seulement contre un faux Fing
 > Agent. Dites sur le forum Gladys ce qui marche et ce qui ne marche pas.
 
-Intégration non officielle, sans lien avec Fing.
+Fing et son logo sont des marques de Fing Limited. Cette intégration est non officielle, sans lien avec Fing Limited ni approuvée par Fing Limited.
 
 ## Avant de commencer : activer l'API locale
 

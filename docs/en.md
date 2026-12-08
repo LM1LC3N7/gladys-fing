@@ -20,7 +20,7 @@ renamed).
 > Home Assistant uses, and tested against a fake Fing Agent only. Please
 > report what works and what does not on the Gladys forum.
 
-Unofficial integration, not affiliated with Fing.
+Fing and its logo are trademarks of Fing Limited. This integration is unofficial and is not affiliated with, endorsed or sponsored by Fing Limited.
 
 ## Before you start: turn on the local API
 

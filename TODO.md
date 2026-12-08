@@ -96,6 +96,7 @@ up to date at the end of every milestone.
 - **Not used in v1**: contacts (`/1/people`, Fing desktop only), the agent
   description (UPnP XML on port 44444: an XML parser for little gain), no
   dashboard widget.
+- 2026-12-08 — Logo: forbidden; https://www.fing.com/fing-terms-of-service/ 5.3: no use of any Fing trademark or logo without express written consent. Trademark notice completed. Holder read there: Fing Limited (Dublin).
 
 ## Next
 

@@ -26,8 +26,7 @@ MAC addresses normalized to 12 hexadecimal digits, devices without a valid
 MAC left out. The contacts (`/1/people`) and the agent description (UPnP on
 port 44444) are not used.
 
-Fing is a trademark of Fing Ltd; this integration is unofficial and not
-affiliated with Fing.
+Fing and its logo are trademarks of Fing Limited. This integration is unofficial and is not affiliated with, endorsed or sponsored by Fing Limited.
 
 ## LM1LC3N7/gladys-netbird
 

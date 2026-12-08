@@ -14,7 +14,7 @@ Agent or a Fingbox, through its local API. Read only.
 [fing-agent-pyapi](https://github.com/fingltd/fing-agent-pyapi) (Apache-2.0,
 Fing Ltd) and tested against a fake agent only.
 
-Unofficial integration, not affiliated with Fing.
+Fing and its logo are trademarks of Fing Limited. This integration is unofficial and is not affiliated with, endorsed or sponsored by Fing Limited.
 
 ## Documentation
 
